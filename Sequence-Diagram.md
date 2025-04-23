@@ -1,1 +1,1 @@
-![](docs/sequence-diagram.jpg)
+![Sequence-Diagram](https://github.com/SELISEdigitalplatforms/l0-net-ecohub-saf/blob/dev/docs/sequence-digaram.jpg)
